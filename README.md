@@ -200,9 +200,14 @@ Contributions are welcome! Please feel free to submit a Pull Request.
         <img src="https://github.com/aayushijha0907.png" width="100px;" alt="Aayushi Jha"/><br>
         <sub><b>Aayushi Jha</b></sub>
         <br><br>
+        <tr>
+          <td align="center">
          <a href="https://github.com/SanikaChandratre">
         <img src="https://github.com/SanikaChandratre.png" width="100px;" alt="Sanika Chandrate"/><br>
         <sub><b>Sanika Chandrate </b></sub>
+         </a>
+          </td>
+        </tr>
       </a>
     </tr>
     </td>
