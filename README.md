@@ -8,7 +8,7 @@
 
 ### ET HACKATHON PROBLEM STATEMENT 8
 ### TEAM NAME- Aayushi_sanika
-### TEAM MEMBER : AAYUSHI JHA and SANIKA CHANDRATE
+### TEAM MEMBER : AAYUSHI JHA and SANIKA CHANDRATRE
 
 [![Stars](https://img.shields.io/github/stars/aayushijha0907/FactoryBrainAI-ET-Hackathon?style=for-the-badge&color=7C3AED)](https://github.com/aayushijha0907/FactoryBrainAI-ET-Hackathon/stargazers)
 [![Forks](https://img.shields.io/github/forks/aayushijha0907/FactoryBrainAI-ET-Hackathon?style=for-the-badge&color=58A6FF)](https://github.com/aayushijha0907/FactoryBrainAI-ET-Hackathon/forks)
@@ -203,8 +203,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
         <tr>
           <td align="center">
          <a href="https://github.com/SanikaChandratre">
-        <img src="https://github.com/SanikaChandratre.png" width="100px;" alt="Sanika Chandrate"/><br>
-        <sub><b>Sanika Chandrate </b></sub>
+        <img src="https://github.com/SanikaChandratre.png" width="100px;" alt="Sanika Chandratre"/><br>
+        <sub><b>Sanika Chandratre </b></sub>
          </a>
           </td>
         </tr>
