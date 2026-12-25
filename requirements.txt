@@ -17,3 +17,4 @@ pandas
 python-dotenv
 pydantic
 unstructured
+plotly
