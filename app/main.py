@@ -54,16 +54,17 @@ with st.sidebar:
     st.divider()
     
     page = st.radio(
-        "Navigation",
-        options=[
-            "🏠 Home",
-            "📤 Upload Documents",
-            "💬 AI Chat",
-            "📊 Dashboard",
-            "🕸️ Knowledge Graph"
-        ],
-        label_visibility="collapsed"
-    )
+    "Navigation",
+    options=[
+        "🏠 Home",
+        "📤 Upload Documents",
+        "💬 AI Chat",
+        "📊 Dashboard",
+        "🕸️ Knowledge Graph",
+    ],
+    key="nav_page",
+    label_visibility="collapsed",
+)
     
     st.divider()
     
