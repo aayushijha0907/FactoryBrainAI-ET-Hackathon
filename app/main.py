@@ -1,16 +1,23 @@
-import streamlit as st
-from dotenv import load_dotenv
+
 import os
+import sys
+from dotenv import load_dotenv
+import streamlit as st
+
+# Ensure the repository root is on sys.path so sibling directories (frontend, backend, agents, etc.) import cleanly
+ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+if ROOT_DIR not in sys.path:
+    sys.path.insert(0, ROOT_DIR)
+
+# Load environment variables before importing modules that read them at import time
+load_dotenv()
 
 # Import frontend modules
 from frontend.home import show_home
 from frontend.upload import show_upload
 from frontend.chat import show_chat
 from frontend.dashboard import show_dashboard
-from frontend.graph import show_graph
-
-# Load environment variables
-load_dotenv()
+from frontend.graph_view import show_graph
 
 # ====================== CONFIG ======================
 st.set_page_config(
