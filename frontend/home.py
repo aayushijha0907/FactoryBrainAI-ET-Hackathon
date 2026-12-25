@@ -111,8 +111,9 @@ def show_home():
     
     c1, c2 = st.columns(2)
     with c1:
-        if st.button("📤 Upload Documents", type="primary", use_container_width=True, key="upload_btn"):
-            st.switch_page("pages/2_Upload_Documents.py")   # Adjust path as needed
+        
+        st.session_state["nav_page"] = "📤 Upload Documents"
+        st.rerun()
     with c2:
         if st.button("💬 Start AI Chat", use_container_width=True, key="chat_btn"):
             st.switch_page("pages/3_AI_Chat.py")
